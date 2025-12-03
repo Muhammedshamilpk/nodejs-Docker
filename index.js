@@ -7,6 +7,8 @@ app.get('/', (req, res) => {
   res.send('🚀 Hello from Dockerized Node.js Express Server updated images!');
 });
 
+console.log("message")
+
 app.listen(PORT, () => {
     console.log(`✅ App is running`);
   console.log(`✅ Server is running on http://localhost:${PORT}`);
